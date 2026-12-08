@@ -7,7 +7,7 @@ function Header() {
           <p className="text-sm font-semibold tracking-widest text-amber-300">
             MOVIE PICK
           </p>
-          <h1 className="text-2xl font-bold">MOVIE PICK</h1>
+          {/* <h1 className="text-2xl font-bold">MOVIE PICK</h1> */}
         </div>
       </header>
     </div>
